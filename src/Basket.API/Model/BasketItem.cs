@@ -9,6 +9,8 @@ public class BasketItem : IValidatableObject
     public decimal OldUnitPrice { get; set; }
     public int Quantity { get; set; }
     public string PictureUrl { get; set; }
+    public string Description { get; set; }
+
 
     public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
     {
